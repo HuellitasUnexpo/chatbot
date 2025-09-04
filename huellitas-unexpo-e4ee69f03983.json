@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "huellitas-unexpo",
+  "private_key_id": "e4ee69f039837a87401ca1516f0aeff999f7d4e1",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQC8nsgprdEaQxCD\nP+bxXkudnle30WQMRZcy6Qta+adk7bZaeBTFRm0yENdu4d8rs1DLmcsKLDBi6e3T\nbE61EvpDvdU+iRpSMlOpSTARh+UpzVGey7X1IaoX0X08bh3vbrgitw3OboeF65/p\nGEIbcFkUjnK6IpHsw+zt5Sm/2Y0EZGC40W4vdyRJ7I7hs98BHLVsqUcPvQnpakWr\nG5ocu2G8yfT4kSHshmtXjSughGytfhuZSmtvqg5HM5yw0SSql56OMB1SRE6EoGeM\n7kj84qUewlDmHI9abTGuZKV1yVRbFqsUdziPdNijiqP6ntd6yDJla2FwS5eAr/sX\nJt/tvpBHAgMBAAECggEACZZw1QQx4hgGfgSLXIC9YK1K3Ea8w1VfWMKHPrynLqvK\n2tvYguHsnq7SI63qxIxly3nYFOIgQC7lHH9fm7flZmo35mjrIG0Jd4UHP0+LdJFW\n7ZpId8XE6Dqz3j9UrsRIgGSSbgg3CvzNws2Czyxbu7cKmf2l+SHXS/7Uq4Bx8dxm\nKKagRlDfFA4YQDlqQvDEtR8mf4HEfXfwUGum9vM4d4er1raxD2NWVlQGLbKIu/Tr\nM4fThRVA4u2HtWW0hdPylVhtdLdKftn6SaNFQnCNFn1ZVx5HsXHUjEpresvT3c0I\ncRRREd5eqC9aGt/u0tKj0vWJXrsfodsDMB+lffqsSQKBgQDsa0rNkTd6DhkG3P37\nvajxlGOB+UgCbwdBy+nkPxXOh96EoPKhkuxwif3eSbXQ/MEeKCu9mRQ8CArLM3HC\nV8tfSdPwVUprbIAAhwgLBQ7ojuDwRZDcQPnQVkzg9HJYTvxMEM3msgYkZatN7Qe0\nOCDJt+9RbQ2PN6KpdcfHLP+BqQKBgQDMPgcdCd3TNSGspmxOtiUHG4d5RjOfr6J6\nVrHH+PtPFn6clu9OhFLeuVAGu8SoTF9RZstoIb4JQWlYyhcJ1MQhJV02G/PHTqbf\n6p003eoIczD3SxCo+yHyvRXpOMA6NPn6eOKSix3PyqKBmGdbijtHEP/4roXYDWuO\nWK6q49GYbwKBgGUm4rJhV2MZdQvCschrtUTnQEvz5CNmbaxxGnlVpHbhGwuT8TvA\nKPldkQjycKAiBF5qwYw1Wrr0lemq8Rk9hv4WEF/bniOoIHwZSg+s8lv+Ba/Hk9so\n0bmZsvrsm5+866V/6xixQn+AIHMO3yT0ftLPp80m445LN4VZp0hIsGlBAoGAXCAK\nY13E8fTASLkUl3hvQUJ4nAo/VOMLHbWnITU8XhMebxFhxf/HxXC/GRpu/R7dy8Db\nNRArQM+BbixRsfyHrw/EeJipIBhpCw0vdd43JzKWPqVcUWxdhrklffo8MsUckI8g\nW8tmWgjjviL5VAAI9uhDHW/TLX34Ks/zkV+Ldf8CgYBi4oysBSSrvYQykr0Wlagw\nwKJjCFvr9EKCpU1tD/zRNdKJ48uEbwtTIJnHv/k9pt+CIR4fGxXw7Bi1NtQbHhKy\nFQ9R1bH26Y8SaNA4AV+TZKvA3WUt2E/eQLxPLkufHAisPG9Us66Fe4GkNx4+z+7Z\n3CG3tXB0Cs8Y+YJ/YDlifA==\n-----END PRIVATE KEY-----\n",
+  "client_email": "huellitas-unexpo-bot@huellitas-unexpo.iam.gserviceaccount.com",
+  "client_id": "111021042183399308485",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/huellitas-unexpo-bot%40huellitas-unexpo.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
